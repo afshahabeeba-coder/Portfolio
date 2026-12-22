@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Afsha Habeeba | Portfolio</title>
+  <style>
+    body { font-family: Verdana, sans-serif; max-width: 800px; margin: auto; padding: 16px; }
+    header { border-bottom: 4px solid teal; }
+    nav ul { display: flex; gap: 20px; list-style: none; padding: 0; }
+    img { max-width: 100%; }
+    .avatar { border-radius: 50%; }
+    .cards { display: flex; flex-wrap: wrap; gap: 12px; }
+    article { flex: 1 1 200px; border: 1px solid gray; padding: 12px; }
+    input, textarea { display: block; width: 100%; margin-bottom: 12px; }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>Afsha Habeeba</h1>
+    <p>Aspiring web developer</p>
+    <nav>
+      <ul>
+        <li><a href="#about">About</a></li>
+        <li><a href="#skills">Skills</a></li>
+        <li><a href="#projects">Projects</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main>
+    <section id="about">
+      <h2>About</h2>
+      <img class="avatar" src="https://placehold.co/120x120/teal/white?text=Me" alt="Round teal avatar with the word Me">
+      <p>I am a student learning web development.</p>
+    </section>
+
+    <section id="skills">
+      <h2>Skills</h2>
+      <ul>
+        <li>HTML</li>
+        <li>VS Code</li>
+        <li>Basic CSS</li>
+      </ul>
+    </section>
+
+    <section id="projects">
+      <h2>Projects</h2>
+      <div class="cards">
+        <article>
+          <img src="https://placehold.co/300x150/teal/white?text=Portfolio" alt="Teal banner reading Portfolio">
+          <h3>Portfolio page</h3>
+          <p>This page, built with semantic HTML.</p>
+        </article>
+        <article>
+          <img src="https://placehold.co/300x150/brown/white?text=Recipe" alt="Brown banner reading Recipe">
+          <h3>Recipe page</h3>
+          <p>A planned page with ingredients and steps.</p>
+        </article>
+        <article>
+          <img src="https://placehold.co/300x150/navy/white?text=Survey" alt="Navy banner reading Survey">
+          <h3>Survey form</h3>
+          <p>A planned form for collecting feedback.</p>
+        </article>
+      </div>
+    </section>
+
+    <section id="contact">
+      <h2>Contact</h2>
+      <form>
+        <label for="name">Name</label>
+        <input type="text" id="name" name="name" required>
+        <label for="email">Email</label>
+        <input type="email" id="email" name="email" required>
+        <label for="message">Message</label>
+        <textarea id="message" name="message" rows="4" required></textarea>
+        <button type="submit">Send message</button>
+      </form>
+    </section>
+  </main>
+
+  <footer>
+    <p>&copy; 2026 Afsha Habeeba</p>
+  </footer>
+</body>
+</html>
